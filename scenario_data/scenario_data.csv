@@ -209,20 +209,23 @@ S1,FR,Efficiency|Shelter|Residential|Illumination,%,1,1.1257,1.3905
 S1,FR,Efficiency|Shelter|Residential|Infrastucture,%,1,0.9932,0.9932
 S1,FR,Clothing|DLS,unit,1,1,1
 S1,FR,Efficiency|Clothing|Electricity washing and drying,%,1,1.3401,4.1905
+S1,FR,Efficiency|Clothing|Washing appliances,%,1,1.01,1.01
 S1,FR,Collective services|DLS,unit,1,1,1
-S1,FR,Efficiency|Collective services|Space heating and cooling,%,1,0.99942,0.99827
+S1,FR,Efficiency|Collective services|Space heating and cooling,%,1,1.001346,1.004048
 S1,FR,Efficiency|Collective services|Illumination,%,1,1.1333,1.40
+S1,FR,Efficiency|Collective services|Infrastucture,%,1,1.062,1.211
 S1,FR,Healthcare|DLS,unit,1,1,1
-S1,FR,Efficiency|Healthcare|Space heating and cooling,%,1,1.0008,1.0025
+S1,FR,Efficiency|Healthcare|Space heating and cooling,%,1,0.996390,0.98925
+S1,FR,Efficiency|Healthcare|Infrastucture,%,1,1.060,1.203
 S1,FR,Education|DLS,unit,1,1,1
-S1,FR,Efficiency|Education|Space heating and cooling,%,1,0.9944,0.9834
+S1,FR,Efficiency|Education|Space heating and cooling,%,1,0.9925,0.9778
+S1,FR,Efficiency|Education|Infrastucture,%,1,1.035,1.114
 S1,FR,Hygiene|DLS,unit,1,1,1
 S1,FR,Efficiency|Hygiene|Domestic hot water,%,1,1.0105,1.0316
-S1,FR,Efficiency|Hygiene|Waste,%,1,1.5143,3.0814
 S1,FR,Communication|DLS,unit,1,1,1
-S1,FR,Efficiency|Communication|Electricity,%,1,0.9849,0.9848
-S1,FR,Efficiency|Hygiene|Phone infrastructure,%,1,0.9817,0.9811
-S1,FR,Efficiency|Hygiene|Networks infrastructure,%,1,0.9860,0.9860
+S1,FR,Efficiency|Communication|Electricity,%,1,0.9943,0.9942
+S1,FR,Efficiency|Hygiene|Phone infrastructure,%,1,0.9830,0.9826
+S1,FR,Efficiency|Hygiene|Networks infrastructure,%,1,0.9861,0.9861
 S1,FR,Nutrition|Food|Diet,unit,1,1,1
 S1,FR,Efficiency|Food|Red meat,%,1,1.3211,4.0827
 S1,FR,Efficiency|Food|Swine,%,1,1.3109,3.7978
@@ -237,6 +240,8 @@ S1,FR,Efficiency|Food|Oil,%,1,0.9075,0.7596
 S1,FR,Efficiency|Food|Soybean,%,1,0.2793,0.1109
 S1,FR,Efficiency|Food|Tofu,%,1,0.6806,0.4069
 S1,FR,Efficiency|Food|Sugar,%,1,1.0534,1.1868
+S1,FR,Efficiency|Food|Food waste,%,1,1.2462,1.8870
+S1,FR,Efficiency|Food|Biowastes eol,%,1,1.0947,1.1603
 S1,FR,Nutrition|Cooking|LPG,%,0.1478,0.1761,0.2058
 S1,FR,Nutrition|Cooking|Natural gas,%,0.3075,0.2417,0.1862
 S1,FR,Nutrition|Cooking|Electricity,%,0.5447,0.5822,0.608

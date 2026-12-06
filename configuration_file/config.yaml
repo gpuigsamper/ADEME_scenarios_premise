@@ -39,7 +39,43 @@ regionalize:
 
     - name: methane, from electrochemical methanation, transport
       reference product: methane, from electrochemical methanation, transport
-      exists in original database: True 
+      exists in original database: True
+
+    - name: market for waste cement in concrete and mortar
+      reference product: waste cement in concrete and mortar
+      exists in original database: True
+
+    - name: market for waste paperboard
+      reference product: waste paperboard
+      exists in original database: True
+
+    - name: market group for waste wood, untreated
+      reference product: waste wood, untreated
+      exists in original database: True
+
+    - name: market for waste reinforced concrete
+      reference product: waste reinforced concrete
+      exists in original database: True
+
+    - name: market for waste bulk iron, excluding reinforcement
+      reference product: waste bulk iron, excluding reinforcement
+      exists in original database: True
+
+    - name: market for waste brick
+      reference product: waste brick
+      exists in original database: True
+
+    - name: market for waste yarn and waste textile
+      reference product: waste yarn and waste textile
+      exists in original database: True
+
+    - name: market for waste electric and electronic equipment
+      reference product: waste electric and electronic equipment
+      exists in original database: True
+
+    - name: treatment of used smartphone, mechanical treatment
+      reference product: used smartphone
+      exists in original database: True
 
 production pathways:
 
@@ -2076,71 +2112,6 @@ production pathways:
       new dataset: True
       regionalize: True
 
-# EoL treatments
-
-  eol_msw_sanitary_landfill:
-    production volume:
-      variable: Hygiene|Waste treatment|MSW|Sanitary landfill
-    ecoinvent alias:
-      name: treatment of municipal solid waste, sanitary landfill
-      reference product: municipal solid waste
-      exists in original database: True
-      regionalize: True
-
-  eol_biowaste_composting:
-    production volume:
-      variable: Hygiene|Waste treatment|Biowaste|Industrial composting
-    ecoinvent alias:
-      name: treatment of biowaste, industrial composting
-      reference product: biowaste
-      exists in original database: True
-      regionalize: True
-
-  eol_inert_landfill:
-    production volume:
-      variable: Hygiene|Waste treatment|Inert|Material landfill
-    ecoinvent alias:
-      name: treatment of inert waste, inert material landfill
-      reference product: inert waste, for final disposal
-      exists in original database: True
-      regionalize: True
-
-  eol_msw_incineration:
-    production volume:
-      variable: Hygiene|Waste treatment|MSW|Incineration
-    ecoinvent alias:
-      name: treatment of municipal solid waste, municipal incineration
-      reference product: electricity, for reuse in municipal waste incineration only
-      exists in original database: True
-      regionalize: True
-
-  eol_msw_unsanitray_landfill:
-    production volume:
-      variable: Hygiene|Waste treatment|MSW|Unsanitary landfill
-    ecoinvent alias:
-      name: treatment of municipal solid waste, unsanitary landfill, wet infiltration class (500mm)
-      reference product: municipal solid waste
-      exists in original database: True
-      regionalize: True
-
-  eol_inert_sanitary_landfill:
-    production volume:
-      variable: Hygiene|Waste treatment|Inert|Sanitary landfill
-    ecoinvent alias:
-      name: treatment of inert waste, sanitary landfill
-      reference product: inert waste
-      exists in original database: True
-      regionalize: True
-
-  eol_hazardous_deposit:
-    production volume:
-      variable: Hygiene|Waste treatment|Hazardous|Deposit
-    ecoinvent alias:
-      name: treatment of hazardous waste, underground deposit
-      reference product: hazardous waste, for underground deposit
-      exists in original database: True
-      regionalize: True
-
 # Mobility DLS
 
   mobility:
@@ -2187,7 +2158,10 @@ production pathways:
             - kraft
             - sawnwood
             - concrete
-            - steel           
+            - steel
+            - iron
+            - paperboard
+            - wood           
 
 # Clothing
 
@@ -2205,6 +2179,11 @@ production pathways:
         includes:
           technosphere:
             - electricity
+      - variable: Efficiency|Clothing|Washing appliances
+        reference year: 2020
+        includes:
+          technosphere:
+            - washing machine
 
 # Collective services
 
@@ -2227,6 +2206,12 @@ production pathways:
         includes:
           technosphere:
             - electricity
+      - variable: Efficiency|Collective services|Infrastucture
+        reference year: 2020
+        includes:
+          technosphere:
+            - sawnwood
+            - wood
 
 # Healthcare
 
@@ -2249,6 +2234,12 @@ production pathways:
         includes:
           technosphere:
             - electricity
+      - variable: Efficiency|Healthcare|Infrastucture
+        reference year: 2020
+        includes:
+          technosphere:
+            - sawnwood
+            - wood
 
 # Education
 
@@ -2271,6 +2262,12 @@ production pathways:
         includes:
           technosphere:
             - electricity
+      - variable: Efficiency|Education|Infrastucture
+        reference year: 2020
+        includes:
+          technosphere:
+            - sawnwood
+            - wood
 
 # Hygiene
 
@@ -2288,11 +2285,6 @@ production pathways:
         includes:
           technosphere:
             - heat
-      - variable: Efficiency|Hygiene|Waste
-        reference year: 2020
-        includes:
-          technosphere:
-            - treatment
 
 # Communciation
 
@@ -2321,6 +2313,7 @@ production pathways:
           technosphere:
             - laptop
             - internet
+            - waste electric
 
 # Nutrition
 
@@ -2440,8 +2433,16 @@ production pathways:
         includes:
           technosphere:
             - sugar
-
-  
+      - variable: Efficiency|Food|Food waste 
+        reference year: 2020
+        includes:
+          technosphere:
+            - provisioning
+      - variable: Efficiency|Food|Biowastes eol
+        reference year: 2020
+        includes:
+          technosphere:
+            - composting
 
 # Cooking
 
@@ -3704,32 +3705,6 @@ markets:
       - name: empty market, proxy for market for heat non-shelter
         product: empty market, proxy for market for heat non-shelter
         location: FR
-
-  # EoL treatment
-
-  - name: market for EoL, Tr2050
-    reference product: waste treatment
-    unit: kilogram
-    includes:
-      - eol_biowaste_composting
-      - eol_hazardous_deposit
-      - eol_inert_landfill
-      - eol_inert_sanitary_landfill
-      - eol_msw_incineration
-      - eol_msw_unsanitray_landfill
-      - eol_msw_sanitary_landfill
-  
-    replaces:
-      - name: treatment of municipal solid waste, sanitary landfill
-        product: municipal solid waste
-        location: RoW
-    
-    replaces in:
-      - name: market for hygiene DLS, Tr2050
-        location: FR
-        operator: equals
-
-    waste market: True
     
   # Nutrition DLS 
 
