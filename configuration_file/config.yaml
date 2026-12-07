@@ -2433,11 +2433,6 @@ production pathways:
         includes:
           technosphere:
             - sugar
-      - variable: Efficiency|Food|Food waste 
-        reference year: 2020
-        includes:
-          technosphere:
-            - provisioning
       - variable: Efficiency|Food|Biowastes eol
         reference year: 2020
         includes:
@@ -2459,6 +2454,11 @@ production pathways:
         includes:
           technosphere:
             - electricity
+      - variable: Efficiency|Food|Food waste
+        reference year: 2020
+        includes:
+          technosphere:
+            - food waste
 
   cooking_gas:
     production volume:
@@ -2488,7 +2488,12 @@ production pathways:
         includes:
           technosphere:
             - electricity
-  
+      - variable: Efficiency|Food|Food waste
+        reference year: 2020
+        includes:
+          technosphere:
+            - food waste
+
   cooking_lpg:
     production volume:
       variable: Nutrition|Cooking|LPG
@@ -2517,6 +2522,11 @@ production pathways:
         includes:
           technosphere:
             - electricity
+      - variable: Efficiency|Food|Food waste
+        reference year: 2020
+        includes:
+          technosphere:
+            - food waste
 
 markets:
 
