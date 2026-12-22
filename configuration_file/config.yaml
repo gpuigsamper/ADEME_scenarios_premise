@@ -2285,8 +2285,14 @@ production pathways:
         includes:
           technosphere:
             - heat
+      - variable: Efficiency|Hygiene|Toilet
+        reference year: 2020
+        includes:
+          technosphere:
+            - ceramics
+            - landfill
 
-# Communciation
+# Communication
 
   communication:
     production volume:
@@ -2302,12 +2308,12 @@ production pathways:
         includes:
           technosphere:
             - electricity
-      - variable: Efficiency|Hygiene|Phone infrastructure
+      - variable: Efficiency|Communication|Phone infrastructure
         reference year: 2020
         includes:
           technosphere:
             - smartphone
-      - variable: Efficiency|Hygiene|Networks infrastructure
+      - variable: Efficiency|Communication|Networks infrastructure
         reference year: 2020
         includes:
           technosphere:

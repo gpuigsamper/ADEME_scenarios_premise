@@ -222,10 +222,11 @@ S1,FR,Efficiency|Education|Space heating and cooling,%,1,0.9925,0.9778
 S1,FR,Efficiency|Education|Infrastucture,%,1,1.035,1.114
 S1,FR,Hygiene|DLS,unit,1,1,1
 S1,FR,Efficiency|Hygiene|Domestic hot water,%,1,1.0105,1.0316
+S1,FR,Efficiency|Hygiene|Toilet,%,1,0.9860,0.9860
 S1,FR,Communication|DLS,unit,1,1,1
 S1,FR,Efficiency|Communication|Electricity,%,1,0.9943,0.9942
-S1,FR,Efficiency|Hygiene|Phone infrastructure,%,1,0.9830,0.9826
-S1,FR,Efficiency|Hygiene|Networks infrastructure,%,1,0.9861,0.9861
+S1,FR,Efficiency|Communication|Phone infrastructure,%,1,0.9830,0.9826
+S1,FR,Efficiency|Communication|Networks infrastructure,%,1,0.9860,0.9860
 S1,FR,Nutrition|Food|Diet,unit,1,1,1
 S1,FR,Efficiency|Food|Red meat,%,1,1.3211,4.0827
 S1,FR,Efficiency|Food|Swine,%,1,1.3109,3.7978
